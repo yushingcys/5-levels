@@ -44,6 +44,12 @@ Zip the `5-levels` folder (the one containing `SKILL.md`) and upload it under **
 - "Explain how TCP congestion control works in five levels."
 - `/5-levels` with no topic explains the most recent thing discussed in the conversation, such as a solution just proposed or a bug just diagnosed.
 
+## Tip: pair it with a `human/` folder
+
+In a project or repo, keep a `human/` folder that holds everything *you* need to read: specs, design decisions, summaries of what the AI built, anything you're responsible for verifying. The rest of the repo can be written for agents; `human/` is your reading list.
+
+Then run 5-levels on it, for example `/5-levels human/auth-design.md`, and climb until you can answer the check question at your level. Save the explanations back into `human/` so they're there the next time you, or a teammate, need them.
+
 ## Credit
 
 The five-reader format comes from WIRED's *5 Levels* series. This project is not affiliated with or endorsed by WIRED.
