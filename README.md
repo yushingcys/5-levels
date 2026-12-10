@@ -1,6 +1,6 @@
 # 5 Levels
 
-An [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that explains any topic five times, each level deeper than the last. Inspired by WIRED's *5 Levels* video series, where one expert explains a concept to five people of increasing expertise.
+An [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that explains any topic five times, each level deeper than the last.
 
 | Level | Reader |
 |---|---|
@@ -12,7 +12,9 @@ An [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/o
 
 ## Why
 
-AI now writes more than we can easily understand, and human verification has become the bottleneck. This skill is built to help you actually understand something, not just read about it:
+As human understanding and verification become the new bottlenecks in the AI loop, I made a skill inspired by WIRED's *5 Levels*, where ideas are explained to you in five increasing levels of depth/difficulty.
+
+It's built to help you actually understand something, not just read about it:
 
 - **One running example** is carried through all five levels, so you watch the same idea deepen instead of reading five unrelated explanations.
 - **Each level starts from what that reader already knows**, as the WIRED experts do.
