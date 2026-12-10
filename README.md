@@ -1,18 +1,25 @@
 # 5 Levels
 
-An [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that explains any topic five times, each level deeper than the last:
+An [Agent Skill](https://docs.claude.com/en/docs/agents-and-tools/agent-skills/overview) for Claude that explains any topic five times, each level deeper than the last. Inspired by WIRED's *5 Levels* video series, where one expert explains a concept to five people of increasing expertise.
 
-| Level | Audience | What it adds |
-|---|---|---|
-| 1 | Elementary school student | The single core idea, in everyday words with one kid-friendly analogy |
-| 2 | Middle school student | Real terminology, cause and effect, a simple example |
-| 3 | University student | The textbook mechanism, formulas, links to neighbouring concepts |
-| 4 | Postgraduate / PhD student | Formal definitions, where assumptions break, open questions, key papers |
-| 5 | Industry practitioner | Peer-to-peer: trade-offs, rules of thumb, real-world failure modes |
+| Level | Reader |
+|---|---|
+| 1 | Child |
+| 2 | Teen |
+| 3 | College student |
+| 4 | Grad student |
+| 5 | Expert in the topic's own field, e.g. a senior physician for medicine or a research mathematician for math |
 
-Level 5 adapts to the field. A medical question is answered as if you were an experienced physician, a database question as if you were a senior DBA, a math question as if you were a research mathematician.
+## Why
 
-If the conversation already contains a practitioner-level explanation of the topic, Level 5 is skipped instead of repeated.
+AI now writes more than we can easily understand, and human verification has become the bottleneck. This skill is built to help you actually understand something, not just read about it:
+
+- **One running example** is carried through all five levels, so you watch the same idea deepen instead of reading five unrelated explanations.
+- **Each level starts from what that reader already knows**, as the WIRED experts do.
+- **A check question ends every level**, with an answer key at the end, so you can tell whether you really understood before moving up.
+- **Level 5 is two experts talking shop**: daily practice (tools, judgement calls, how things fail) and the frontier (what's unsolved, where people disagree).
+
+If the conversation already contains an expert-level explanation of the topic, Level 5 is skipped instead of repeated.
 
 ## Install
 
@@ -36,6 +43,10 @@ Zip the `5-levels` folder (the one containing `SKILL.md`) and upload it under **
 - `/5-levels the Riemann hypothesis`
 - "Explain how TCP congestion control works in five levels."
 - `/5-levels` with no topic explains the most recent thing discussed in the conversation, such as a solution just proposed or a bug just diagnosed.
+
+## Credit
+
+The five-reader format comes from WIRED's *5 Levels* series. This project is not affiliated with or endorsed by WIRED.
 
 ## License
 
